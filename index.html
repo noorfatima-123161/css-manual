@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luma — Clothing Store</title>
+  <meta name="description" content="Luma is your premium clothing destination. Discover the latest fashion trends, collections, and exclusive sales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo">Luma</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#series" class="nav-link">Series</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="btn-shop" id="btn-shop-nav">Shop Now</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1400&q=80" alt="Fashion hero" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content" id="hero-content">
+      <span class="hero-tag reveal-up">New Season 2026</span>
+      <h1 class="hero-title reveal-up delay-1">Clothing<br /><em>Store</em></h1>
+      <p class="hero-subtitle reveal-up delay-2">Curated fashion for the bold &amp; the beautiful.<br />Discover your signature style.</p>
+      <div class="hero-cta reveal-up delay-3">
+        <a href="#products" class="btn-primary">Explore Collection</a>
+        <a href="#about" class="btn-ghost">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" id="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT US ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title">About Us</h2>
+        <p class="section-desc">We are passionate about fashion, craftsmanship, and making every person feel confident in what they wear.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal-up delay-1">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&q=80" alt="Fashion model 1" />
+            <div class="about-card-overlay">
+              <span>Editorial</span>
+            </div>
+          </div>
+          <h3>Editorial Style</h3>
+          <p>Bold looks curated by top stylists from around the world.</p>
+        </div>
+        <div class="about-card reveal-up delay-2">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=400&q=80" alt="Fashion model 2" />
+            <div class="about-card-overlay">
+              <span>Quality</span>
+            </div>
+          </div>
+          <h3>Premium Quality</h3>
+          <p>Only the finest materials from sustainable sources.</p>
+        </div>
+        <div class="about-card reveal-up delay-3">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&q=80" alt="Fashion model 3" />
+            <div class="about-card-overlay">
+              <span>Trend</span>
+            </div>
+          </div>
+          <h3>Trend Forward</h3>
+          <p>Always ahead of the curve with the latest runway trends.</p>
+        </div>
+        <div class="about-card reveal-up delay-4">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80" alt="Fashion model 4" />
+            <div class="about-card-overlay">
+              <span>Heritage</span>
+            </div>
+          </div>
+          <h3>Rich Heritage</h3>
+          <p>A decade of passion, craftsmanship, and dedication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SALE BANNER ===== -->
+  <section class="sale-banner" id="sale">
+    <div class="sale-bg">
+      <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=1400&q=80" alt="Sale background" />
+      <div class="sale-overlay"></div>
+    </div>
+    <div class="sale-content reveal-up">
+      <p class="sale-tag">Limited Time Offer</p>
+      <h2 class="sale-title">SALE UP TO <span class="sale-pct">70%</span></h2>
+      <p class="sale-sub">Last 2 days remaining — don't miss your chance!</p>
+      <a href="#products" class="btn-primary btn-sale" id="btn-sale">Shop the Sale</a>
+    </div>
+    <div class="sale-big-text">70</div>
+  </section>
+
+  <!-- ===== STATS / FEATURES ===== -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <h2 class="section-title">Find Every Our Store</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal-up delay-1">
+          <div class="stat-icon">🏪</div>
+          <div class="stat-number" data-target="120">0</div>
+          <div class="stat-label">Stores Worldwide</div>
+        </div>
+        <div class="stat-card reveal-up delay-2">
+          <div class="stat-icon">👗</div>
+          <div class="stat-number" data-target="5400">0</div>
+          <div class="stat-label">Products Available</div>
+        </div>
+        <div class="stat-card reveal-up delay-3">
+          <div class="stat-icon">🌍</div>
+          <div class="stat-number" data-target="48">0</div>
+          <div class="stat-label">Countries Reached</div>
+        </div>
+        <div class="stat-card reveal-up delay-4">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label">% Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR PRODUCTS ===== -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Our Products</h2>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal-up delay-1" id="prod-1">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="Men's casual" />
+            <div class="product-badge">New</div>
+            <div class="product-actions">
+              <button class="btn-wishlist" aria-label="Add to wishlist">♡</button>
+              <button class="btn-cart" aria-label="Add to cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Men's Wear</span>
+            <h3 class="product-name">Classic Casual Jacket</h3>
+            <div class="product-price">
+              <span class="price-old">$120</span>
+              <span class="price-new">$85</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal-up delay-2" id="prod-2">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=500&q=80" alt="Men's fashion" />
+            <div class="product-badge sale">Sale</div>
+            <div class="product-actions">
+              <button class="btn-wishlist" aria-label="Add to wishlist">♡</button>
+              <button class="btn-cart" aria-label="Add to cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Streetwear</span>
+            <h3 class="product-name">Urban Street Style</h3>
+            <div class="product-price">
+              <span class="price-old">$95</span>
+              <span class="price-new">$60</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal-up delay-3" id="prod-3">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80" alt="Men's formal" />
+            <div class="product-badge">Trending</div>
+            <div class="product-actions">
+              <button class="btn-wishlist" aria-label="Add to wishlist">♡</button>
+              <button class="btn-cart" aria-label="Add to cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Formal</span>
+            <h3 class="product-name">Executive Slim Suit</h3>
+            <div class="product-price">
+              <span class="price-new">$195</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal-up delay-4" id="prod-4">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534030347209-467a5b0ad3e6?w=500&q=80" alt="Men's dark" />
+            <div class="product-badge sale">-40%</div>
+            <div class="product-actions">
+              <button class="btn-wishlist" aria-label="Add to wishlist">♡</button>
+              <button class="btn-cart" aria-label="Add to cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Dark Edition</span>
+            <h3 class="product-name">Midnight Collection</h3>
+            <div class="product-price">
+              <span class="price-old">$150</span>
+              <span class="price-new">$90</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="products-cta reveal-up">
+        <a href="#" class="btn-outline" id="btn-all-products">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-inner reveal-up">
+        <div class="newsletter-text">
+          <span class="section-label">Stay Updated</span>
+          <h2>Be the First to Know!</h2>
+          <p>Subscribe for exclusive deals, new arrivals, and style inspiration delivered straight to your inbox.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+          <div class="form-group">
+            <input type="text" id="nl-name" placeholder="Your Name" required />
+            <input type="email" id="nl-email" placeholder="Your Email Address" required />
+          </div>
+          <button type="submit" class="btn-primary" id="btn-subscribe">Subscribe Now</button>
+          <p class="form-note">No spam, ever. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG / LATEST POSTS ===== -->
+  <section class="section blog" id="blog">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Fashion Tips</span>
+        <h2 class="section-title">Latest Trends</h2>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card blog-featured reveal-up delay-1" id="blog-1">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=700&q=80" alt="Fashion blog 1" />
+            <span class="blog-cat-badge">Style Guide</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">June 1, 2026</span>
+            <h3>How to Style Your Summer Wardrobe in 2026</h3>
+            <p>Discover the top trends defining summer fashion this year and how to incorporate them effortlessly.</p>
+            <a href="#" class="blog-link">Read More →</a>
+          </div>
+        </article>
+
+        <div class="blog-side">
+          <article class="blog-card reveal-up delay-2" id="blog-2">
+            <div class="blog-img-wrap blog-img-sm">
+              <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400&q=80" alt="Fashion blog 2" />
+              <span class="blog-cat-badge">Accessories</span>
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">May 28, 2026</span>
+              <h3>The Must-Have Accessories This Season</h3>
+              <p>From bags to belts — the accessories you can't afford to miss.</p>
+              <a href="#" class="blog-link">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal-up delay-3" id="blog-3">
+            <div class="blog-img-wrap blog-img-sm">
+              <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&q=80" alt="Fashion blog 3" />
+              <span class="blog-cat-badge">Lifestyle</span>
+            </div>
+            <div class="blog-content">
+              <span class="blog-date">May 20, 2026</span>
+              <h3>Building a Sustainable Capsule Wardrobe</h3>
+              <p>Less is more — here's how to curate a minimalist closet you'll love.</p>
+              <a href="#" class="blog-link">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LATEST SERIES ===== -->
+  <section class="section series" id="series">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Exclusive Drops</span>
+        <h2 class="section-title">Latest Series</h2>
+      </div>
+      <div class="series-grid">
+        <div class="series-card reveal-up delay-1" id="series-1">
+          <div class="series-img-wrap">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&q=80" alt="Series 1" />
+            <div class="series-overlay">
+              <div class="series-info">
+                <h3>Spring Drop</h3>
+                <span>42 Pieces</span>
+              </div>
+            </div>
+          </div>
+          <p class="series-name">Spring Refresh</p>
+        </div>
+        <div class="series-card reveal-up delay-2" id="series-2">
+          <div class="series-img-wrap">
+            <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=500&q=80" alt="Series 2" />
+            <div class="series-overlay">
+              <div class="series-info">
+                <h3>Noir Edit</h3>
+                <span>28 Pieces</span>
+              </div>
+            </div>
+          </div>
+          <p class="series-name">Noir Edition</p>
+        </div>
+        <div class="series-card reveal-up delay-3" id="series-3">
+          <div class="series-img-wrap">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&q=80" alt="Series 3" />
+            <div class="series-overlay">
+              <div class="series-info">
+                <h3>Luxe Basics</h3>
+                <span>35 Pieces</span>
+              </div>
+            </div>
+          </div>
+          <p class="series-name">Luxe Basics</p>
+        </div>
+        <div class="series-card reveal-up delay-4" id="series-4">
+          <div class="series-img-wrap">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=500&q=80" alt="Series 4" />
+            <div class="series-overlay">
+              <div class="series-info">
+                <h3>Evening Glam</h3>
+                <span>19 Pieces</span>
+              </div>
+            </div>
+          </div>
+          <p class="series-name">Evening Glam</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LAST COLLECTION ===== -->
+  <section class="section collection" id="collection">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Season Finale</span>
+        <h2 class="section-title">Last Collection</h2>
+        <p class="section-desc">Our most iconic pieces — crafted for those who dare to stand out.</p>
+      </div>
+      <div class="collection-grid">
+        <div class="collection-item collection-tall reveal-up delay-1" id="coll-1">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Collection 1" />
+          <div class="collection-overlay">
+            <span class="collection-tag">Signature</span>
+            <h3>Heritage Coat</h3>
+            <p>$340</p>
+          </div>
+        </div>
+        <div class="collection-item reveal-up delay-2" id="coll-2">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Collection 2" />
+          <div class="collection-overlay">
+            <span class="collection-tag">Bestseller</span>
+            <h3>Luma Dress</h3>
+            <p>$215</p>
+          </div>
+        </div>
+        <div class="collection-item reveal-up delay-3" id="coll-3">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80" alt="Collection 3" />
+          <div class="collection-overlay">
+            <span class="collection-tag">New</span>
+            <h3>Satin Bliss</h3>
+            <p>$175</p>
+          </div>
+        </div>
+        <div class="collection-item reveal-up delay-2" id="coll-4">
+          <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?w=600&q=80" alt="Collection 4" />
+          <div class="collection-overlay">
+            <span class="collection-tag">Limited</span>
+            <h3>Velvet Touch</h3>
+            <p>$290</p>
+          </div>
+        </div>
+        <div class="collection-item reveal-up delay-3" id="coll-5">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80" alt="Collection 5" />
+          <div class="collection-overlay">
+            <span class="collection-tag">Editor's Pick</span>
+            <h3>Boho Chic</h3>
+            <p>$155</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Happy Clients</span>
+        <h2 class="section-title">Testimonials</h2>
+      </div>
+      <div class="testimonials-track" id="testi-track">
+        <div class="testi-slide active" id="testi-1">
+          <div class="testi-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah M." />
+          </div>
+          <div class="testi-stars">★★★★★</div>
+          <blockquote class="testi-quote">"Absolutely love the quality and style. Every piece I've ordered from Luma has exceeded my expectations. The attention to detail is unmatched!"</blockquote>
+          <cite class="testi-name">Sarah Mitchell</cite>
+          <span class="testi-role">Fashion Blogger, NY</span>
+        </div>
+        <div class="testi-slide" id="testi-2">
+          <div class="testi-avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James R." />
+          </div>
+          <div class="testi-stars">★★★★★</div>
+          <blockquote class="testi-quote">"The best clothing store I've found online. Fast shipping, incredible packaging, and the suits fit perfectly. Luma is my go-to for everything!"</blockquote>
+          <cite class="testi-name">James Rodriguez</cite>
+          <span class="testi-role">Creative Director, LA</span>
+        </div>
+        <div class="testi-slide" id="testi-3">
+          <div class="testi-avatar">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Emma W." />
+          </div>
+          <div class="testi-stars">★★★★★</div>
+          <blockquote class="testi-quote">"I've been a loyal customer for 3 years and Luma never disappoints. The Last Collection was a masterpiece. Worth every penny!"</blockquote>
+          <cite class="testi-name">Emma Watson</cite>
+          <span class="testi-role">Model & Influencer, London</span>
+        </div>
+      </div>
+      <div class="testi-dots" id="testi-dots">
+        <button class="testi-dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+        <button class="testi-dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+        <button class="testi-dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+      </div>
+      <div class="testi-nav">
+        <button class="testi-prev" id="testi-prev" onclick="prevSlide()" aria-label="Previous">&#8592;</button>
+        <button class="testi-next" id="testi-next" onclick="nextSlide()" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / MAP ===== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Our Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-up delay-1">
+          <div class="contact-card" id="contact-store">
+            <div class="contact-icon">📍</div>
+            <h3>Flagship Store</h3>
+            <p>123 Fashion Ave, Suite 500<br />New York, NY 10001</p>
+          </div>
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <h3>Phone</h3>
+            <p>+1 (800) 555-LUMA<br />Mon–Sat, 9am – 7pm</p>
+          </div>
+          <div class="contact-card" id="contact-email">
+            <div class="contact-icon">✉️</div>
+            <h3>Email</h3>
+            <p>hello@lumastore.com<br />support@lumastore.com</p>
+          </div>
+          <div class="contact-card" id="contact-hours">
+            <div class="contact-icon">🕐</div>
+            <h3>Store Hours</h3>
+            <p>Mon–Fri: 9am – 8pm<br />Sat–Sun: 10am – 6pm</p>
+          </div>
+        </div>
+        <div class="contact-map reveal-up delay-2">
+          <div class="map-placeholder" id="map-placeholder">
+            <iframe
+              title="Luma Store Location"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-74.0060%2C40.7128%2C-73.9960%2C40.7228&amp;layer=mapnik&amp;marker=40.7178%2C-74.0010"
+              width="100%"
+              height="100%"
+              style="border:0; border-radius:16px;"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo footer-logo">Luma</a>
+          <p>Your premium fashion destination. Curated style for the bold and beautiful.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram" id="social-ig">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook" id="social-fb">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a4 4 0 0 0-4 4v3H8v4h3v8h4v-8h3l1-4h-4V6a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest" id="social-pin">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.15 1.22-5.15s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.58 2.26-.87 3.51-.25 1.05.52 1.9 1.54 1.9 1.85 0 3.09-2.37 3.09-5.19 0-2.15-1.46-3.65-3.55-3.65-2.42 0-3.84 1.82-3.84 3.7 0 .73.28 1.52.63 1.95a.25.25 0 0 1 .06.24l-.24 1-.36 1.46c-.05.22-.18.27-.41.16-1.5-.7-2.44-2.89-2.44-4.65 0-3.77 2.74-7.24 7.91-7.24 4.15 0 7.38 2.96 7.38 6.91 0 4.12-2.6 7.43-6.21 7.43-1.21 0-2.35-.63-2.74-1.37l-.75 2.78c-.27 1.04-1 2.35-1.49 3.15.99.3 2.05.47 3.15.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter" id="social-tw">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Men's Collection</a></li>
+            <li><a href="#">Women's Collection</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Sale Items</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Luma Clothing Store. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script>
+    // ========== NAVBAR SCROLL ==========
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      // Back to top
+      const btt = document.getElementById('back-to-top');
+      if (window.scrollY > 400) btt.classList.add('visible');
+      else btt.classList.remove('visible');
+    });
+
+    // ========== MOBILE MENU ==========
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // ========== INTERSECTION OBSERVER (Reveal Animations) ==========
+    const revealEls = document.querySelectorAll('.reveal-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => observer.observe(el));
+
+    // ========== STAT COUNTER ==========
+    const statNums = document.querySelectorAll('.stat-number');
+    const statsSection = document.getElementById('stats');
+    let counted = false;
+    const statsObserver = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting && !counted) {
+        counted = true;
+        statNums.forEach(num => {
+          const target = parseInt(num.getAttribute('data-target'));
+          let current = 0;
+          const step = Math.ceil(target / 60);
+          const interval = setInterval(() => {
+            current = Math.min(current + step, target);
+            num.textContent = current.toLocaleString();
+            if (current >= target) clearInterval(interval);
+          }, 25);
+        });
+      }
+    }, { threshold: 0.3 });
+    statsObserver.observe(statsSection);
+
+    // ========== TESTIMONIALS SLIDER ==========
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.testi-slide');
+    const dots = document.querySelectorAll('.testi-dot');
+
+    function goToSlide(index) {
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+
+    function nextSlide() { goToSlide(currentSlide + 1); }
+    function prevSlide() { goToSlide(currentSlide - 1); }
+
+    // Auto-slide
+    setInterval(nextSlide, 5000);
+
+    // ========== NEWSLETTER FORM ==========
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('btn-subscribe');
+      btn.textContent = '✓ Subscribed!';
+      btn.style.background = '#10b981';
+      setTimeout(() => {
+        btn.textContent = 'Subscribe Now';
+        btn.style.background = '';
+        e.target.reset();
+      }, 3000);
+    }
+
+    // ========== WISHLIST BUTTONS ==========
+    document.querySelectorAll('.btn-wishlist').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.classList.toggle('active');
+        this.textContent = this.classList.contains('active') ? '♥' : '♡';
+      });
+    });
+  </script>
+</body>
+</html>
